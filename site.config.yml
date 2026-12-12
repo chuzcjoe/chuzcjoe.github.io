@@ -49,13 +49,13 @@ head:
 navbar:
   menu:
     Home: /
-    Archives: /archives
-    Life: /categories/life
-    C/C++: /categories/cpp
-    CG/CV: /categories/CGV
-    Misc: /categories/misc
-    Tool: /categories/tool
-    私房菜: /about
+    Archives: /archives/
+    Life: /categories/life/
+    C/C++: /categories/cpp/
+    CG/CV: /categories/CGV/
+    Misc: /categories/misc/
+    Tool: /categories/tool/
+    私房菜: /about/
   links:
     Download on GitHub:
       icon: fab fa-github

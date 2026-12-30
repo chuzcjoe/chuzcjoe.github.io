@@ -46,7 +46,7 @@ widgets:
       Bulma: https://bulma.io
 ---
 
-2026 Christmas Holiday Trip.
+Arnold, **Yosemite National Park**
 
 <!-- more -->
 

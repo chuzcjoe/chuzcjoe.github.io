@@ -46,7 +46,7 @@ widgets:
       Bulma: https://bulma.io
 ---
 
-Arnold, **Yosemite National Park**
+Arnold, Yosemite National Park
 
 <!-- more -->
 
